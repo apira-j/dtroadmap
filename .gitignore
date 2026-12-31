@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/cache/
+data/logs/
+data/chroma_db/
+.pytest_cache/
+
+# Framework papers: download them yourself (see data/corpus/README.md)
+data/corpus/**/*.pdf
